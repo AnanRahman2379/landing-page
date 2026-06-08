@@ -1,2 +1,2 @@
 # landing-page
-for demo
+https://ananrahman2379.github.io/landing-page/
